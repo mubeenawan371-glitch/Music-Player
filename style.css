@@ -1,0 +1,27 @@
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+    font-family:Arial;
+}
+
+.player{
+    background:#1e1e1e;
+    color:white;
+    padding:30px;
+    text-align:center;
+    border-radius:12px;
+    width:250px;
+}
+
+button{
+    margin:10px;
+    padding:10px;
+    border:none;
+    background:#00c2ff;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
